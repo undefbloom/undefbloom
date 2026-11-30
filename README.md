@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Lea</h1>
-<h3 align="center">A hobbyist dev and musician from Hamburg, Germany</h3>
+<h3 align="center">I am from Hamburg, Germany and I code in my free time</h3>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=undefbloom&label=Profile%20views&color=0e75b6&style=flat" alt="undefbloom" />
@@ -13,8 +13,6 @@
 - 🌱 I’m currently learning **Rust**, **NixOS**
 
 - 👨‍💻 All of my projects are available [here](https://bee.undefbloom.com/undefbloom?tab=repositories) / [Or on GitHub](https://github.com/undefbloom?tab=repositories)
-
-- 🎧 All of my music is available on [Spotify](https://open.spotify.com/artist/27Xh2ZXegzgznunYkoFwgd?si=5fcyu4zaQaq3C23Ofc3zaw&nd=1)
 
 - 📫 How to reach me **lea@anhalt.me**
 
