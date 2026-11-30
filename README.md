@@ -6,13 +6,13 @@
 <a href="https://twitter.com/undefbloom" target="blank"><img src="https://img.shields.io/twitter/follow/undefbloom?logo=twitter&style=flat" alt="thebittim" /></a>
 </p>
 
-- 🔭 I’m currently working on [Moss Launcher](https://bee.undefbloom.com/undefbloom/moss) / [Mirrored on Github](https;//github.com/bittim/moss)
+- 🔭 I’m currently working on [Moss Launcher](https://bee.undefbloom.com/undefbloom/moss) / [Mirrored on Github](https;//github.com/undefbloom/moss)
 
-- 🕹️ My current side project [My NixOS setup](https://bee.undefbloom.com/undefbloom/nixos) / [Mirrored on Github](https;//github.com/bittim/nixos)
+- 🕹️ My current side project [My NixOS setup](https://bee.undefbloom.com/undefbloom/nixos) / [Mirrored on Github](https;//github.com/undefbloom/nixos)
 
 - 🌱 I’m currently learning **Rust**, **NixOS**
 
-- 👨‍💻 All of my projects are available [here](https://bee.undefbloom.com/undefbloom?tab=repositories) / [Or on GitHub](https://github.com/BitTim?tab=repositories)
+- 👨‍💻 All of my projects are available [here](https://bee.undefbloom.com/undefbloom?tab=repositories) / [Or on GitHub](https://github.com/undefbloom?tab=repositories)
 
 - 🎧 All of my music is available on [Spotify](https://open.spotify.com/artist/27Xh2ZXegzgznunYkoFwgd?si=5fcyu4zaQaq3C23Ofc3zaw&nd=1)
 
@@ -30,26 +30,26 @@
 
 <p><picture>
   <source
-    srcset="https://streak-stats.demolab.com?user=BitTim&theme=catppuccin-mocha&hide_border=true&border_radius=8&card_width=650"
+    srcset="https://streak-stats.demolab.com?user=undefbloom&theme=catppuccin-mocha&hide_border=true&border_radius=8&card_width=650"
     media="(prefers-color-scheme: dark)"
   />
   
   <source
-    srcset="https://streak-stats.demolab.com?user=BitTim&theme=catppuccin-latte&hide_border=true&border_radius=8&card_width=650"
+    srcset="https://streak-stats.demolab.com?user=undefbloom&theme=catppuccin-latte&hide_border=true&border_radius=8&card_width=650"
     media="(prefers-color-scheme: light)"
   />
 
-  <img height=240 align="center" src="https://streak-stats.demolab.com?user=BitTim&theme=catppuccin-latte&hide_border=true&border_radius=8&card_width=650" alt="GitHub Streak" />
+  <img height=240 align="center" src="https://streak-stats.demolab.com?user=undefbloom&theme=catppuccin-latte&hide_border=true&border_radius=8&card_width=650" alt="GitHub Streak" />
 </picture></p>
 
 <p><picture>
   <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=bittim&show_icons=true&size_weight=0.5&count_weight=0.5&theme=catppuccin_mocha&locale=en&&langs_count=8&layout=compact&hide_border=true&border_radius=8&card_width=633.33"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=undefbloom&show_icons=true&size_weight=0.5&count_weight=0.5&theme=catppuccin_mocha&locale=en&&langs_count=8&layout=compact&hide_border=true&border_radius=8&card_width=633.33"
     media="(prefers-color-scheme: dark)"
   />
   
   <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=bittim&show_icons=true&size_weight=0.5&count_weight=0.5&theme=catppuccin_latte&locale=en&&langs_count=8&layout=compact&hide_border=true&border_radius=8&card_width=633.33"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=undefbloom&show_icons=true&size_weight=0.5&count_weight=0.5&theme=catppuccin_latte&locale=en&&langs_count=8&layout=compact&hide_border=true&border_radius=8&card_width=633.33"
     media="(prefers-color-scheme: light)"
   />
 
