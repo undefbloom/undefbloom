@@ -6,9 +6,9 @@
 <a href="https://twitter.com/undefbloom" target="blank"><img src="https://img.shields.io/twitter/follow/undefbloom?logo=twitter&style=flat" alt="undefbloom" /></a>
 </p>
 
-- 🔭 I’m currently working on [Moss Launcher](https://bee.undefbloom.com/undefbloom/moss) / [Mirrored on Github](https;//github.com/undefbloom/moss)
+- 🔭 I’m currently working on [Moss Launcher](https://bee.undefbloom.com/undefbloom/moss) / [Mirrored on Github](https://github.com/undefbloom/moss)
 
-- 🕹️ My current side project [My NixOS setup](https://bee.undefbloom.com/undefbloom/nixos) / [Mirrored on Github](https;//github.com/undefbloom/nixos)
+- 🕹️ My current side project [My NixOS setup](https://bee.undefbloom.com/undefbloom/nixos) / [Mirrored on Github](https://github.com/undefbloom/nixos)
 
 - 🌱 I’m currently learning **Rust**, **NixOS**
 
@@ -35,16 +35,16 @@
   />
   
   <source
-    srcset="https://streak-stats.demolab.com?user=undefbloom&theme=cozy-cat&hide_border=true&border_radius=8&card_width=650"
+    srcset="https://streak-stats.demolab.com?user=undefbloom&theme=catppuccin-latte&hide_border=true&border_radius=8&card_width=650"
     media="(prefers-color-scheme: light)"
   />
 
-  <img height=240 align="center" src="https://streak-stats.demolab.com?user=undefbloom&theme=cozy-cat&hide_border=true&border_radius=8&card_width=650" alt="GitHub Streak" />
+  <img height=240 align="center" src="https://streak-stats.demolab.com?user=undefbloom&theme=catppuccin-latte&hide_border=true&border_radius=8&card_width=650" alt="GitHub Streak" />
 </picture></p>
 
 <p><picture>
   <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=undefbloom&show_icons=true&size_weight=0.5&count_weight=0.5&theme=rose-pine&locale=en&&langs_count=8&layout=compact&hide_border=true&border_radius=8&card_width=633.33"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=undefbloom&show_icons=true&size_weight=0.5&count_weight=0.5&theme=rose_pine&locale=en&&langs_count=8&layout=compact&hide_border=true&border_radius=8&card_width=633.33"
     media="(prefers-color-scheme: dark)"
   />
   
