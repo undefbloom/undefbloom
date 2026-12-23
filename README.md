@@ -6,13 +6,13 @@
 <a href="https://twitter.com/undefbloom" target="blank"><img src="https://img.shields.io/twitter/follow/undefbloom?logo=twitter&style=flat" alt="undefbloom" /></a>
 </p>
 
-- 🔭 I’m currently working on [Moss Launcher](https://bee.undefbloom.com/undefbloom/moss) / [Mirrored on Github](https://github.com/undefbloom/moss)
+- 🔭 I’m currently working on [Moss Launcher](https://tangled.org/did:plc:2djjze2aopbpapzbcan7pqwr) / [Mirrored on Github](https://github.com/undefbloom/moss)
 
-- 🕹️ My current side project [My NixOS setup](https://bee.undefbloom.com/undefbloom/nixos) / [Mirrored on Github](https://github.com/undefbloom/nixos)
+- 🕹️ My current side project [My NixOS setup](https://tangled.org/did:plc:b4bpdmf67tugkzz67h3cdzu6) / [Mirrored on Github](https://github.com/undefbloom/nixos)
 
 - 🌱 I’m currently learning **Rust**, **NixOS**
 
-- 👨‍💻 All of my projects are available [here](https://bee.undefbloom.com/undefbloom?tab=repositories) / [Or on GitHub](https://github.com/undefbloom?tab=repositories)
+- 👨‍💻 All of my projects are available [here](https://tangled.org/undefbloom.com?tab=repos) / [Or on GitHub](https://github.com/undefbloom?tab=repositories)
 
 - 📫 How to reach me **lea@anhalt.me**
 
